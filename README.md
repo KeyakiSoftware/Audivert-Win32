@@ -13,7 +13,7 @@ Audivert（オーディバート）は、動画や音声ファイルを FLAC・W
 
 ### Microsoft Store 版（おすすめ）
 
-<a href="https://apps.microsoft.com/detail/STORE_ID?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
+<a href="https://apps.microsoft.com/detail/9PJWF8QM8C6Q?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
 
 インストールや更新はストアが行います。新しいバージョンも自動で届きます。x64 と ARM64 の両方に対応しています。
 
@@ -123,7 +123,7 @@ Audivert converts video and audio files to FLAC, WAV, MP3, AAC and other audio f
 
 **Microsoft Store (recommended)** — installs and updates automatically (x64 and ARM64):
 
-<a href="https://apps.microsoft.com/detail/STORE_ID"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+<a href="https://apps.microsoft.com/detail/9PJWF8QM8C6Q"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 
 **Portable version (this repository)** — no installation required, x64 only:
 
