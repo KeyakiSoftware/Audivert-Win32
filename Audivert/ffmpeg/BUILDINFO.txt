@@ -1,0 +1,7 @@
+﻿asset=ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip
+url=https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip
+release_published=2026-12-03T14:03:05Z
+build_scripts=https://github.com/BtbN/FFmpeg-Builds
+ffmpeg_source=https://ffmpeg.org/download.html#get-sources
+version_line=ffmpeg version n9.1-7-gb19b76de55-20261203 Copyright (c) 2000-2026 the FFmpeg developers
+ffmpeg_commit=https://github.com/FFmpeg/FFmpeg/commit/b19b76de55

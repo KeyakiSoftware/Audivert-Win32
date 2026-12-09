@@ -1,0 +1,29 @@
+Audivert Privacy Policy
+
+Publisher: Keyaki Software
+Last updated: December 7, 2026
+
+1. Information we collect
+Audivert does not collect any information, including personal information, usage data, device information, or the contents of your audio files. There is no account registration.
+
+2. Network communication
+Audivert does not communicate over the internet. It contains no advertising, analytics, or crash reporting.
+The only exception: when you click the "☕ Support on Ko-fi" button, the app opens the Ko-fi page (https://ko-fi.com/keyaki_software) in your default browser. This happens only when you explicitly click the button, and anything that follows is governed by Ko-fi's privacy policy.
+In addition, the Microsoft Store version uses the Microsoft Store service in Windows to check for updates (at startup, which you can turn off in Settings, and when you click "Check for updates") and to show the rating and review screen. These exchanges are handled by Windows and the Microsoft Store and are governed by the Microsoft Privacy Statement. Audivert itself sends no information.
+
+3. Your files
+All conversion and BPM detection take place on your PC. Your files are never sent anywhere.
+The app reads and writes only the files you select or drop and the output location you choose.
+The app modifies the tags of an original file only when you click "Apply BPM" and confirm the write. Files created by conversion receive a BPM tag depending on your settings.
+
+4. Information stored on your device
+Settings (output formats, presets, etc.) are stored in the app's own folder. The operation log (paths of converted files and error messages) is kept in memory only while the app is running and is discarded when you close it. It is written to a file only when you choose "Save log" or turn on "Also write the log to a file" in Settings (such files are deleted automatically after 7 days). None of this ever leaves your device. Uninstalling the app removes all settings and recorded logs.
+
+5. Children's privacy
+Because Audivert collects no information, it collects no information from children.
+
+6. Changes
+If this policy changes, we will announce it together with an app update on the Store listing and in the app's "About & licenses" page.
+
+7. Contact
+Please use the support contact shown on the Audivert listing in the Microsoft Store.
