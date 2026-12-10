@@ -1,13 +1,14 @@
-# Audivert（Windows デスクトップ版）
+# Audivert：動画から音声を抽出・MP3／FLAC／WAV に一括変換できる Windows 用 無料音声変換ソフト（BPM 計測つき）
 
-Audivert（オーディバート）は、動画や音声ファイルを FLAC・WAV・MP3・AAC などの各種オーディオ形式にまとめて変換し、曲の BPM（テンポ）も検出できるアプリです。
-変換する前に、音質が落ちるかどうかを ✅ / ℹ️ / ⚠️ でひと目で確認できます。
+Audivert（オーディバート）は、動画や音声ファイルを MP3・FLAC・WAV・AAC などの各種オーディオ形式にまとめて変換できる、無料の音声変換ソフト（オーディオコンバーター）です。
+MP4・MKV などの動画から音声だけを抽出したり（MP4 → MP3 など）、曲の BPM（テンポ）を計測してタグに書き込んだりもできます。
+変換する前に、音質が落ちるかどうかを ✅ / ℹ️ / ⚠️ でひと目で確認できます。広告なし・オフラインで動作します。
 
 開発: Keyaki Software　／　バージョン: 1.1.0
 
 [English](#english)
 
-![Audivert の変換画面](docs/screenshot.png)
+![Audivert：動画・音声ファイルを MP3・FLAC・WAV などにまとめて変換。MP4 などの動画から音声だけを抽出できます](docs/images/ja-convert.png)
 
 ## 入手方法
 
@@ -37,6 +38,10 @@ Audivert（オーディバート）は、動画や音声ファイルを FLAC・W
 #### アンインストール
 
 `Audivert` フォルダーを削除します。設定・プリセット・ログも消す場合は、`%LOCALAPPDATA%\Audivert` フォルダーも削除してください。
+
+| 曲の BPM（テンポ）を自動で計測 | 音質の劣化が変換前にわかる |
+|---|---|
+| ![BPM の計測：テンポを信頼度とともに表示し、タグに書き込める](docs/images/ja-bpm.png) | ![音質の判定：非可逆→非可逆の再圧縮などで劣化する場合は変換前に警告](docs/images/ja-quality.png) |
 
 ## 動作環境
 
@@ -113,11 +118,13 @@ Audivert（オーディバート）は、動画や音声ファイルを FLAC・W
 
 ---
 
-## English
+## English: free audio converter for Windows (MP4 to MP3, FLAC, WAV, BPM detection)
 
-Audivert converts video and audio files to FLAC, WAV, MP3, AAC and other audio formats in batches, and detects the BPM (tempo) of your tracks. Before converting, it shows at a glance whether quality will be lost. Everything runs offline on your PC.
+Audivert is a free audio converter for Windows. It batch converts video and audio files to MP3, FLAC, WAV, AAC and other audio formats, extracts the audio from MP4, MKV and other videos, and detects the BPM (tempo) of your tracks. Before converting, it shows at a glance whether quality will be lost. No ads; everything runs offline on your PC.
 
-![Audivert main window](docs/screenshot-en.png)
+![Audivert: batch convert video and audio files to MP3, FLAC, WAV and more, and extract audio from MP4 videos](docs/images/en-convert.png)
+
+![Audivert: detect the BPM of every track and write it to the tags](docs/images/en-bpm.png)
 
 ### Get Audivert
 
